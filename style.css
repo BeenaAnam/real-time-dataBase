@@ -1,0 +1,174 @@
+
+/* === Global Reset === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* === Body Styling === */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* === Main Container === */
+#container {
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+/* === Headings === */
+h1 {
+    margin-bottom: 1.5rem;
+    color: #222;
+    font-size: 1.8rem;
+}
+
+/* === Inputs === */
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 4px rgba(37, 117, 252, 0.3);
+    outline: none;
+}
+
+/* === Buttons === */
+button {
+    display: inline-block;
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Button Colors */
+#signup, #user-btn {
+    background: #6a11cb;
+    color: #fff;
+}
+
+#login, #send-message {
+    background: #2575fc;
+    color: #fff;
+}
+
+#logout-btn {
+    background: #ff4d4d;
+    color: #fff;
+}
+
+#google-btn {
+    background: #fff;
+    color: #444;
+    border: 1px solid #ccc;
+}
+
+/* Hover Effects */
+button:hover {
+    transform: scale(1.03);
+    filter: brightness(1.05);
+}
+
+/* === Paragraphs === */
+p {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* === Chat Box === */
+#chat-box {
+    background: #f5f5f5;
+    height: 350px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    text-align: left;
+}
+
+/* Chat Messages */
+#chat-box p {
+    background: #e1eaff;
+    color: #333;
+    padding: 0.6rem 0.9rem;
+    border-radius: 6px;
+    margin-bottom: 0.6rem;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+/* Input and Send Button Row */
+#message {
+    width: calc(100% - 110px);
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+}
+
+#send-message {
+    width: 100px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* === Scrollbar Styling (for chat box) === */
+#chat-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chat-box::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+#chat-box::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+/* === Responsive Design === */
+@media (max-width: 480px) {
+    #container {
+        padding: 1.5rem;
+        max-width: 90%;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #message {
+        width: calc(100% - 90px);
+    }
+
+    #send-message {
+        width: 85px;
+    }
+}
